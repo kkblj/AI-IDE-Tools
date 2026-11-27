@@ -65,9 +65,19 @@ A brand new visual dashboard providing a one-stop status overview:
 
 > ![Dashboard Overview](docs/images/dashboard_overview.png)
 
-> ![Usage Statistics](docs/images/usage_stats.png)
-
 > Screenshots updated on November 2, 2026, captured from AI IDE Tools v1.3.78 with account details hidden.
+
+#### 1.1 Usage Statistics
+
+View token usage and estimated cost across all AI platforms in one place, so you can see where your quota goes:
+
+- **Key metrics**: estimated cost, request count, real total tokens, and cache hit rate at a glance
+- **Trend chart**: daily token consumption with time ranges such as today / 7 days / 30 days / this month / all
+- **Multiple views**: switch between request log, by platform, by account, and by model; filter by platform
+- **Request details**: time, app, account, model, estimated cost, new input, output, cache hits, speed (tok/s), and time to first token for every request
+- **One-click sync**: press "Sync usage" to refresh the latest data
+
+> ![Usage Statistics](docs/images/usage_stats.png)
 
 ### 2. Antigravity Account Management
 

@@ -72,9 +72,19 @@ CC Switch 默认数据库位于用户目录下的 `.cc-switch/cc-switch.db`，�
 
 > ![Dashboard Overview](docs/images/dashboard_overview.png)
 
-> ![用量统计](docs/images/usage_stats.png)
-
 > 界面截图更新于 2026-11-02，使用 AI IDE Tools v1.3.78 实机拍摄；账号信息已隐藏。
+
+#### 1.1 用量统计
+
+集中查看各 AI 平台的 Token 用量与估算花费，帮助你了解额度都花在了哪里：
+
+- **核心指标**：估算花费、请求数、真实总 Token、缓存命中率一目了然
+- **趋势图表**：按天展示 Token 消耗，支持今日 / 近 7 天 / 近 30 天 / 本月 / 全部等时间范围
+- **多维度分析**：请求日志、按平台、按账号、按模型四个视图自由切换，可按平台筛选
+- **请求明细**：逐条记录时间、应用、账号、模型、估算花费、新增输入、输出、缓存命中、速度（tok/s）与首字耗时
+- **一键同步**：点击「同步用量」即可刷新最新数据
+
+> ![用量统计](docs/images/usage_stats.png)
 
 ### 2. Antigravity 账号管理
 
