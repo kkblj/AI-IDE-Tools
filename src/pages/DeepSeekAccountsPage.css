@@ -1,0 +1,459 @@
+.deepseek-accounts-page {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.deepseek-flow-notice {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.deepseek-flow-notice-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.deepseek-flow-notice-header svg.rotated {
+  transform: rotate(180deg);
+}
+
+.deepseek-flow-notice-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.deepseek-flow-notice-body {
+  padding: 0 14px 12px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.deepseek-flow-notice-body p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.deepseek-flow-notice-endpoints {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.deepseek-flow-notice-endpoints code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+}
+
+.deepseek-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border));
+  background: color-mix(in srgb, var(--primary) 10%, var(--bg-secondary));
+  color: var(--text-primary);
+}
+
+.deepseek-banner.error {
+  border-color: color-mix(in srgb, var(--danger, #ef4444) 40%, var(--border));
+  background: color-mix(in srgb, var(--danger, #ef4444) 10%, var(--bg-secondary));
+  color: var(--danger, #ef4444);
+}
+
+.deepseek-banner button {
+  background: transparent;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  padding: 2px;
+}
+
+.deepseek-filter-select {
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.deepseek-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 56px 24px;
+  gap: 12px;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border);
+  background: var(--bg-secondary);
+}
+
+.deepseek-empty-state h3 {
+  margin: 0;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.deepseek-empty-state p {
+  margin: 0;
+  max-width: 480px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.deepseek-empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.deepseek-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+}
+
+.deepseek-account-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg-secondary);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.deepseek-account-card:hover {
+  border-color: color-mix(in srgb, var(--primary) 50%, var(--border));
+}
+
+.deepseek-account-card.current {
+  border-color: #4d6bfe;
+  box-shadow: 0 0 0 1px color-mix(in srgb, #4d6bfe 45%, transparent);
+}
+
+.deepseek-account-card.selected {
+  background: color-mix(in srgb, var(--primary) 6%, var(--bg-secondary));
+}
+
+.deepseek-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.deepseek-card-check {
+  margin-top: 2px;
+  cursor: pointer;
+}
+
+.deepseek-card-identity {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.deepseek-card-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.deepseek-card-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 190px;
+}
+
+.deepseek-card-subtitle {
+  font-size: 11px;
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.deepseek-current-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  background: #4d6bfe;
+  color: #fff;
+}
+
+.deepseek-mode-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.deepseek-mode-pill.oauth {
+  background: color-mix(in srgb, #4d6bfe 16%, transparent);
+  color: #6b86ff;
+}
+
+.deepseek-mode-pill.api-key {
+  background: color-mix(in srgb, #10b981 16%, transparent);
+  color: #34d399;
+}
+
+.deepseek-status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.deepseek-status-pill.normal {
+  background: color-mix(in srgb, #22c55e 16%, transparent);
+  color: #22c55e;
+}
+
+.deepseek-status-pill.warning {
+  background: color-mix(in srgb, #f59e0b 16%, transparent);
+  color: #f59e0b;
+}
+
+.deepseek-status-pill.error {
+  background: color-mix(in srgb, #ef4444 16%, transparent);
+  color: #ef4444;
+}
+
+.deepseek-status-pill.neutral {
+  background: var(--bg-tertiary);
+  color: var(--text-muted);
+}
+
+.deepseek-wallet-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+}
+
+.deepseek-wallet-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.deepseek-wallet-row.main .deepseek-wallet-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.deepseek-wallet-row.main .deepseek-wallet-value {
+  font-size: 15px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+}
+
+.deepseek-wallet-row.sub {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.deepseek-wallet-value.bonus {
+  color: var(--primary);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.deepseek-wallet-error {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 2px;
+  font-size: 11px;
+  color: var(--danger, #ef4444);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.deepseek-models-row,
+.deepseek-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.deepseek-model-chip {
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-family: var(--font-mono);
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.deepseek-model-chip.muted {
+  color: var(--text-muted);
+}
+
+.deepseek-tag-chip {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  background: color-mix(in srgb, var(--primary) 12%, transparent);
+  color: var(--primary);
+}
+
+.deepseek-card-note {
+  font-size: 12px;
+  color: var(--text-secondary);
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--bg-tertiary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.deepseek-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.deepseek-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
+.deepseek-card-actions .btn-sm {
+  height: 30px;
+  padding: 0 10px;
+  font-size: 12px;
+  gap: 5px;
+}
+
+.deepseek-card-actions .btn-sm.icon-only {
+  width: 30px;
+  padding: 0;
+  justify-content: center;
+}
+
+.deepseek-card-actions .btn-sm.danger:hover {
+  color: #ef4444;
+  border-color: color-mix(in srgb, #ef4444 45%, var(--border));
+}
+
+.deepseek-table-wrap {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg-secondary);
+  overflow-x: auto;
+}
+
+.deepseek-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.deepseek-table th,
+.deepseek-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.deepseek-table th {
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-tertiary);
+}
+
+.deepseek-table tr.current {
+  background: color-mix(in srgb, #4d6bfe 7%, transparent);
+}
+
+.deepseek-table-account {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.deepseek-table-balance {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.deepseek-table-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+}
+
+.deepseek-modal-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}

@@ -1,0 +1,43 @@
+.cli-accounts-page { padding: 24px 28px; color: var(--text-primary); overflow-y: auto; }
+.cli-accounts-heading, .cli-platform-title, .cli-toolbar, .cli-card-title, .cli-card-meta, .cli-dialog-heading, .cli-dialog-footer, .cli-workspace { display: flex; align-items: center; gap: 12px; }
+.cli-accounts-heading, .cli-toolbar, .cli-card-title, .cli-dialog-heading { justify-content: space-between; }
+.cli-platform-title h1 { margin: 0; font-size: 25px; }
+.cli-platform-title p, .cli-muted { margin: 5px 0; font-size: 12px; color: var(--text-secondary); }
+.cli-accounts-page button { display: inline-flex; justify-content: center; align-items: center; gap: 6px; border: 1px solid var(--border-color, #8883); background: var(--bg-secondary, #8881); color: var(--text-primary); border-radius: 7px; padding: 8px 11px; cursor: pointer; font: inherit; font-size: 12px; }
+.cli-accounts-page button:hover:not(:disabled) { background: var(--bg-hover, #8882); }
+.cli-accounts-page button.primary { background: var(--accent-color, #635bff); border-color: transparent; color: var(--primary-foreground); }
+.cli-accounts-page button:disabled { opacity: .5; cursor: not-allowed; }
+.cli-accounts-page input, .cli-accounts-page select { min-width: 0; border: 1px solid var(--border-color, #8884); border-radius: 7px; padding: 9px 10px; color: var(--text-primary); background: var(--bg-primary, #fff); font: inherit; font-size: 13px; }
+.cli-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.cli-account-guide { border: 1px solid var(--border-color, #8883); background: var(--bg-secondary, #8881); border-radius: 10px; padding: 16px 18px; margin: 22px 0 16px; }
+.cli-account-guide p { margin: 7px 0 0; line-height: 1.65; font-size: 13px; }
+.cli-inline-warning, .cli-message { padding: 12px 16px; border-radius: 8px; margin: 12px 0; background: #48a97a18; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; line-height: 1.6; }
+.cli-inline-warning { background: #d99a131a; }
+.cli-message.error { background: #e34a4a18; color: var(--danger-color, #d84646); }
+.cli-toolbar { flex-wrap: wrap; margin: 16px 0; }
+.cli-search { display: flex; align-items: center; gap: 7px; }
+.cli-workspace { margin: 14px 0 20px; font-size: 12px; }
+.cli-workspace input { flex: 1; max-width: 640px; }
+.cli-account-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.cli-account-card { min-width: 0; padding: 18px; border: 1px solid var(--border-color, #8883); border-radius: 12px; background: var(--bg-secondary, #8881); }
+.cli-account-card.current { border-color: var(--accent-color, #635bff); }
+.cli-card-title h2 { margin: 0; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cli-badge { color: var(--accent-color, #635bff); background: #635bff15; padding: 4px 7px; font-size: 11px; border-radius: 5px; flex-shrink: 0; }
+.cli-card-meta { margin-top: 12px; font-size: 12px; flex-wrap: wrap; color: var(--text-secondary); }
+.cli-status.detected { color: var(--success-color, #26966a); }
+.cli-status.pending { color: #b58220; }
+.cli-card-path { font-size: 11px; color: var(--text-secondary); overflow-wrap: anywhere; line-height: 1.6; }
+.cli-account-card > .cli-actions { margin-top: 18px; }
+.cli-card-secondary { display: flex; gap: 4px; margin-top: 12px; flex-wrap: wrap; }
+.cli-card-secondary button { border: 0; padding: 6px; color: var(--text-secondary); background: transparent; }
+.cli-empty { text-align: center; padding: 64px 20px; color: var(--text-secondary); }
+.cli-empty h2 { font-size: 19px; font-weight: 500; }
+.cli-empty p { font-size: 13px; }
+.cli-dialog { background: var(--bg-primary, #fff); color: var(--text-primary, #222); border: 1px solid var(--border-color, #8884); border-radius: 14px; width: min(540px, calc(100vw - 36px)); padding: 24px; box-shadow: 0 20px 70px #0004; max-height: 85vh; }
+.cli-dialog::backdrop { background: #0007; }
+.cli-dialog form { display: grid; gap: 16px; }
+.cli-dialog h2 { margin: 0; font-size: 19px; }
+.cli-dialog p { margin: 0; line-height: 1.7; font-size: 13px; overflow-wrap: anywhere; }
+.cli-dialog label { display: grid; gap: 8px; font-size: 13px; }
+.cli-dialog-footer { justify-content: flex-end; margin-top: 8px; }
+@media (max-width: 760px) { .cli-accounts-page { padding: 18px; } .cli-accounts-heading, .cli-workspace { flex-wrap: wrap; } .cli-account-grid { grid-template-columns: 1fr; } }

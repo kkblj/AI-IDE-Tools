@@ -1,0 +1,361 @@
+/* ============================================
+   AI IDE Tools - Design System
+   Brand Direction: Minimalist CC Switch Monochrome (Light White default / Dark Black)
+   ============================================ */
+
+/* Important limits in the first layer also override component-specific important styles. */
+@layer simplified-visuals;
+
+:root {
+  /* Typography */
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  /* Windows has neither JetBrains Mono nor SFMono-Regular by default, so without
+     these fallbacks the stack collapsed to the browser's generic `monospace`,
+     which renders digits like "4" with a missing top-right corner. */
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'Cascadia Mono', 'SFMono-Regular', 'Consolas',
+    'DejaVu Sans Mono', monospace;
+
+  /* Monochrome Brand Colors (Light Mode - Crisp Black & White) */
+  --primary: #18181b;
+  --primary-hover: #27272a;
+  --primary-light: rgba(24, 24, 27, 0.07);
+  --primary-foreground: #ffffff;
+  --accent: #3f3f46;
+
+  /* Status Colors */
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --warning-strong: #f97316;
+  --danger: #ef4444;
+
+  /* Background Colors (CC Switch Crisp White & Light Neutral Gray) */
+  --bg-primary: #ffffff;
+  --bg-sidebar: #f7f7f8;
+  /* Solid surfaces: dialogs / dropdowns / menus / cards */
+  --bg-secondary: #ffffff;
+  --bg-surface: var(--bg-secondary);
+  /* Subtle controls: segmented tracks / inputs / table headers */
+  --bg-tertiary: #f4f4f5;
+  --bg-card: #ffffff;
+  --bg-hover: rgba(0, 0, 0, 0.045);
+  --bg-active: #e8e8ea;
+
+  /* Text Colors */
+  --text-primary: #111111;
+  --text-secondary: #52525b;
+  --text-muted: #8e8e93;
+  --text-placeholder: #8e8e93;
+
+  /* Foregrounds for text and icons on tinted surfaces. */
+  --text-info: #18181b;
+  --text-positive: #166534;
+  --text-caution: #92400e;
+  --text-negative: #991b1b;
+  --text-teal: #27272a;
+  --text-purple: #52525b;
+  --heading-gradient: linear-gradient(135deg, var(--text-primary), var(--text-primary));
+
+  /* Border Colors */
+  --border: #e5e5e7;
+  --border-light: #efefef;
+
+  /* Shadows - Crisp & Minimal */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.10);
+
+  /* Gradients (Neutral Monochrome) */
+  --gradient-primary: linear-gradient(135deg, #18181b 0%, #27272a 100%);
+  --gradient-success: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  --gradient-danger: linear-gradient(135deg, #f97316 0%, #ef4444 100%);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Component sizing */
+  --modal-close-icon-size: 16px;
+
+  /* Semantic & Legacy Token Aliases */
+  --border-color: var(--border);
+  --border-medium: var(--border);
+  --border-hover: #d4d4d8;
+  --border-strong: #a1a1aa;
+  --text-tertiary: var(--text-muted);
+  --text-disabled: var(--text-muted);
+  --modal-bg: var(--bg-secondary);
+  --panel-soft-bg: var(--bg-tertiary);
+  --bg-input: var(--bg-secondary);
+  --card: var(--bg-card);
+  --text-color: var(--text-primary);
+  --code-bg: rgba(0, 0, 0, 0.05);
+  --accent-color: var(--primary);
+  --accent-primary: var(--primary);
+  --color-primary: var(--primary);
+  --error: var(--danger);
+  --hover: var(--bg-hover);
+  --shadow-xs: var(--shadow-sm);
+  --shadow-xl: 0 20px 44px rgba(0, 0, 0, 0.14);
+  --tag-bg: var(--bg-tertiary);
+}
+
+/* === Dark Theme (Pure Monochrome Black & Charcoal - Zero Blue) === */
+[data-theme="dark"] {
+  /* Monochrome Brand Colors */
+  --primary: #f4f4f5;
+  --primary-hover: #ffffff;
+  --primary-light: rgba(255, 255, 255, 0.10);
+  --primary-foreground: #09090b;
+  --accent: #d4d4d8;
+
+  /* Status Colors */
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --warning-strong: #f97316;
+  --danger: #ef4444;
+
+  /* Background Colors - Pure Black & Neutral Charcoal */
+  --bg-primary: #0a0a0a;
+  --bg-sidebar: #111111;
+  /* Solid surfaces: dialogs / dropdowns / menus / cards */
+  --bg-secondary: #141414;
+  --bg-surface: var(--bg-secondary);
+  /* Subtle controls */
+  --bg-tertiary: #1f1f1f;
+  --bg-card: #141414;
+  --bg-hover: rgba(255, 255, 255, 0.07);
+  --bg-active: #262626;
+  --bg-input: #1a1a1a;
+
+  /* Text Colors - Inverted Neutral */
+  --text-primary: #f5f5f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --text-placeholder: #71717a;
+  --text-info: #e4e4e7;
+  --text-positive: #86efac;
+  --text-caution: #fcd34d;
+  --text-negative: #fca5a5;
+  --text-teal: #d4d4d8;
+  --text-purple: #d4d4d8;
+  --heading-gradient: linear-gradient(135deg, var(--text-primary), var(--text-primary));
+
+  /* Border Colors */
+  --border: rgba(255, 255, 255, 0.12);
+  --border-light: rgba(255, 255, 255, 0.07);
+  --border-hover: rgba(255, 255, 255, 0.22);
+  --border-strong: rgba(255, 255, 255, 0.30);
+  --code-bg: rgba(255, 255, 255, 0.08);
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #f4f4f5 0%, #e4e4e7 100%);
+
+  /* Shadows - Pure Black */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 14px 32px rgba(0, 0, 0, 0.55);
+  --shadow-xl: 0 22px 48px rgba(0, 0, 0, 0.65);
+
+  color-scheme: dark;
+}
+
+/* Theme color packs (#1399) — layered on light/dark base */
+[data-theme-color="nord"] {
+  --primary: #5e81ac;
+  --primary-hover: #81a1c1;
+  --primary-light: rgba(94, 129, 172, 0.16);
+  --accent: #88c0d0;
+  --gradient-primary: linear-gradient(135deg, #5e81ac 0%, #88c0d0 100%);
+}
+[data-theme-color="nord"][data-theme="dark"] {
+  --bg-primary: #2e3440;
+  --bg-secondary: #3b4252;
+  --bg-tertiary: #434c5e;
+  --text-primary: #eceff4;
+  --text-secondary: #d8dee9;
+}
+[data-theme-color="tokyo-night"] {
+  --primary: #7aa2f7;
+  --primary-hover: #89b4fa;
+  --primary-light: rgba(122, 162, 247, 0.16);
+  --accent: #bb9af7;
+  --gradient-primary: linear-gradient(135deg, #7aa2f7 0%, #bb9af7 100%);
+}
+[data-theme-color="tokyo-night"][data-theme="dark"] {
+  --bg-primary: #1a1b26;
+  --bg-secondary: #24283b;
+  --bg-tertiary: #414868;
+  --text-primary: #c0caf5;
+  --text-secondary: #a9b1d6;
+}
+[data-theme-color="catppuccin"] {
+  --primary: #89b4fa;
+  --primary-hover: #74c7ec;
+  --primary-light: rgba(137, 180, 250, 0.16);
+  --accent: #cba6f7;
+  --gradient-primary: linear-gradient(135deg, #89b4fa 0%, #cba6f7 100%);
+}
+[data-theme-color="catppuccin"][data-theme="dark"] {
+  --bg-primary: #1e1e2e;
+  --bg-secondary: #313244;
+  --text-primary: #cdd6f4;
+}
+[data-theme-color="gruvbox"] {
+  --primary: #d79921;
+  --primary-hover: #fabd2f;
+  --primary-light: rgba(215, 153, 33, 0.16);
+  --accent: #689d6a;
+  --gradient-primary: linear-gradient(135deg, #d79921 0%, #689d6a 100%);
+}
+[data-theme-color="gruvbox"][data-theme="dark"] {
+  --bg-primary: #282828;
+  --bg-secondary: #3c3836;
+  --text-primary: #ebdbb2;
+}
+[data-theme-color="everforest"] {
+  --primary: #a7c080;
+  --primary-hover: #83c092;
+  --primary-light: rgba(167, 192, 128, 0.16);
+  --accent: #7fbbb3;
+  --gradient-primary: linear-gradient(135deg, #a7c080 0%, #7fbbb3 100%);
+}
+[data-theme-color="everforest"][data-theme="dark"] {
+  --bg-primary: #2d353b;
+  --bg-secondary: #343f44;
+  --text-primary: #d3c6aa;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Dark mode body background */
+[data-theme="dark"] body,
+html[data-theme="dark"] body {
+  background: var(--bg-primary);
+  color-scheme: dark;
+}
+
+@layer simplified-visuals {
+  html[data-reduced-motion="true"] body:not(.floating-card-overlay-root) {
+    background: var(--bg-primary) !important;
+  }
+
+  /* Stop decorative animations; keep the existing loading indicators. */
+  html[data-reduced-motion="true"],
+  html[data-reduced-motion="true"]::before,
+  html[data-reduced-motion="true"]::after,
+  html[data-reduced-motion="true"] *:not(:is(.loading-spinner, .spin, .spin svg, .icon-spin, .floating-card-spin, .animate-spin, .chatgpt-plan-spin, .codex-official-spin, .official-auth-spin, .pelican-spinner, .codex-proxy-latency-spinner)),
+  html[data-reduced-motion="true"] *::before,
+  html[data-reduced-motion="true"] *::after {
+    animation: none !important;
+  }
+
+  html[data-reduced-motion="true"] .flying-rocket,
+  html[data-reduced-motion="true"] .side-nav-update-progress-ripple {
+    display: none !important;
+  }
+
+  /* Disable transitions, filters and shadows across the interface. */
+  html[data-reduced-motion="true"],
+  html[data-reduced-motion="true"]::before,
+  html[data-reduced-motion="true"]::after,
+  html[data-reduced-motion="true"] *,
+  html[data-reduced-motion="true"] *::before,
+  html[data-reduced-motion="true"] *::after,
+  html[data-reduced-motion="true"] *::-webkit-slider-thumb {
+    transition: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    filter: none !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* Cards stay still on hover; positioning transforms on controls remain intact. */
+  html[data-reduced-motion="true"] :where(.accounts-page, .codex-accounts-page, .ghcp-accounts-page) :is(.account-card, .codex-account-card, .ghcp-account-card) {
+    transform: none !important;
+  }
+
+  /* Keep the original account surfaces and state indicators from reduced motion. */
+  html[data-reduced-motion="true"] :where(
+    .accounts-page .toolbar,
+    .accounts-page .accounts-grid .account-card,
+    .accounts-page .card-quota-grid,
+    .codex-accounts-page .codex-accounts-grid .codex-account-card,
+    .ghcp-accounts-page .ghcp-accounts-grid .ghcp-account-card
+  ) {
+    background: var(--bg-surface) !important;
+  }
+
+  html[data-reduced-motion="true"] :where(
+    .accounts-page .account-card.selected,
+    .codex-accounts-page .codex-accounts-grid .codex-account-card.selected,
+    .ghcp-accounts-page .ghcp-accounts-grid .ghcp-account-card.selected
+  ) {
+    background: color-mix(in srgb, var(--bg-surface) 88%, var(--primary) 12%) !important;
+  }
+
+  html[data-reduced-motion="true"] :where(
+    .accounts-page .account-card.disabled,
+    .ghcp-accounts-page .ghcp-accounts-grid .ghcp-account-card.disabled
+  ) {
+    background: color-mix(in srgb, var(--bg-surface) 92%, var(--danger) 8%) !important;
+  }
+
+  html[data-reduced-motion="true"] :where(
+    .codex-accounts-page .codex-accounts-grid .codex-account-card:is(.new-api-exclusive, .api-key-usage-account, .sponsor-api-account),
+    .claude-accounts-page .codex-account-card.sponsor-api-account,
+    .claude-accounts-page .ghcp-account-card.sponsor-api-account
+  ) {
+    background: var(--bg-surface) !important;
+  }
+}
+
+/* Optional OLED palette; independent of the existing theme packs. */
+html[data-theme-color="oled"] {
+  --bg-primary: #ffffff;
+  --bg-sidebar: #fafafa;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f5f5f5;
+  --bg-card: #ffffff;
+  --bg-hover: rgba(0, 0, 0, 0.06);
+  --bg-active: #e5e5e5;
+  --text-primary: #000000;
+  --text-secondary: #333333;
+  --text-muted: #666666;
+  --border: rgba(0, 0, 0, 0.2);
+  --border-light: rgba(0, 0, 0, 0.1);
+}
+html[data-theme-color="oled"][data-theme="dark"] {
+  --bg-primary: #000000;
+  --bg-sidebar: #000000;
+  --bg-secondary: #000000;
+  --bg-tertiary: #111111;
+  --bg-card: #000000;
+  --bg-hover: rgba(255, 255, 255, 0.1);
+  --bg-active: #1f1f1f;
+  --text-primary: #ffffff;
+  --text-secondary: #dddddd;
+  --text-muted: #aaaaaa;
+  --border: rgba(255, 255, 255, 0.25);
+  --border-light: rgba(255, 255, 255, 0.12);
+}
+html[data-theme-color="oled"] body {
+  background: var(--bg-primary);
+}

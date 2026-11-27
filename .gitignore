@@ -1,0 +1,73 @@
+# Logs
+logs
+*.log
+*.dmg
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.gemini
+.codegraph/
+# Editor directories and files
+.vscode/*
+.planning
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+locale-check-report.md
+
+docs/platform-integration-guide.md
+docs/plugin-architecture-design.md
+
+# Runtime caches
+src-tauri/arms_cache/
+arms.biz.trace.*
+sidecars/sing-box/bin/
+sidecars/cockpit-cliproxy/bin/
+src-tauri/resources/electron/*
+!src-tauri/resources/electron/.gitkeep
+
+# Swift native menu build artifacts
+src-tauri/native/macos-native-menu/.build/
+.tmp/
+
+# Rust
+target/
+**/*.rs.bk
+docs/plugin-architecture-proposal.md
+.aitasks
+.qoder/
+
+sidecars/mihomo/bin/
+
+# Excluded from upload: build outputs, QA/test artifacts, release binaries, stray files
+.qa/
+tests/
+*.test.*
+scripts/release/frontend-guard-tests/
+release-assets/
+portable-assets/
+*.zip
+*.msi
+*.exe
+*.exit
+(not
+build*.log
+.env
+
+docs/qa-*.txt
+docs/*test-checklist.md
+scripts/test-*-browser.cjs

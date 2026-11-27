@@ -1,0 +1,135 @@
+/* Shared plan/tier badge tokens across all platforms
+ * Paid membership tiers use Codex-inspired fluorescent luminous capsules;
+ * Free, trial, and unknown tiers remain non-fluorescent.
+ */
+:root {
+  /* Non-member / neutral tiers (no fluorescence) */
+  --plan-free-bg: var(--bg-tertiary);
+  --plan-free-color: var(--text-secondary);
+  --plan-free-border: var(--border);
+  --plan-free-shadow: none;
+
+  --plan-trial-bg: rgba(168, 85, 247, 0.14);
+  --plan-trial-color: #7c3aed;
+  --plan-trial-border: rgba(168, 85, 247, 0.32);
+  --plan-trial-shadow: none;
+
+  --plan-unknown-bg: rgba(239, 68, 68, 0.14);
+  --plan-unknown-color: #b91c1c;
+  --plan-unknown-border: rgba(239, 68, 68, 0.32);
+  --plan-unknown-shadow: none;
+
+  /* Core paid membership tiers: Codex-style fluorescent mint-emerald glow */
+  --plan-member-glow-bg: linear-gradient(135deg, #ecfdf5 0%, #a7f3d0 52%, #5eead4 100%);
+  --plan-member-glow-color: #064e3b;
+  --plan-member-glow-border: rgba(16, 185, 129, 0.45);
+  --plan-member-glow-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.68),
+    0 0 9px rgba(16, 185, 129, 0.3),
+    0 1px 3px rgba(5, 150, 105, 0.18);
+
+  --plan-pro-bg: var(--plan-member-glow-bg);
+  --plan-pro-color: var(--plan-member-glow-color);
+  --plan-pro-border: var(--plan-member-glow-border);
+  --plan-pro-shadow: var(--plan-member-glow-shadow);
+
+  --plan-plus-bg: var(--plan-member-glow-bg);
+  --plan-plus-color: var(--plan-member-glow-color);
+  --plan-plus-border: var(--plan-member-glow-border);
+  --plan-plus-shadow: var(--plan-member-glow-shadow);
+
+  --plan-individual-bg: var(--plan-member-glow-bg);
+  --plan-individual-color: var(--plan-member-glow-color);
+  --plan-individual-border: var(--plan-member-glow-border);
+  --plan-individual-shadow: var(--plan-member-glow-shadow);
+
+  --plan-go-bg: var(--plan-member-glow-bg);
+  --plan-go-color: var(--plan-member-glow-color);
+  --plan-go-border: var(--plan-member-glow-border);
+  --plan-go-shadow: var(--plan-member-glow-shadow);
+
+  /* Team / Business / Edu paid tiers: fluorescent cyan-sky glow */
+  --plan-team-bg: linear-gradient(135deg, #ecfeff 0%, #a5f3fc 52%, #38bdf8 100%);
+  --plan-team-color: #0c4a6e;
+  --plan-team-border: rgba(14, 165, 233, 0.48);
+  --plan-team-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.68),
+    0 0 9px rgba(14, 165, 233, 0.28),
+    0 1px 3px rgba(2, 132, 199, 0.18);
+
+  --plan-business-bg: var(--plan-team-bg);
+  --plan-business-color: var(--plan-team-color);
+  --plan-business-border: var(--plan-team-border);
+  --plan-business-shadow: var(--plan-team-shadow);
+
+  --plan-edu-bg: var(--plan-team-bg);
+  --plan-edu-color: var(--plan-team-color);
+  --plan-edu-border: var(--plan-team-border);
+  --plan-edu-shadow: var(--plan-team-shadow);
+
+  /* Enterprise paid tier: fluorescent champagne-amber glow */
+  --plan-enterprise-bg: linear-gradient(135deg, #fffbeb 0%, #fde68a 52%, #fbbf24 100%);
+  --plan-enterprise-color: #78350f;
+  --plan-enterprise-border: rgba(245, 158, 11, 0.52);
+  --plan-enterprise-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.68),
+    0 0 9px rgba(245, 158, 11, 0.3),
+    0 1px 3px rgba(180, 83, 9, 0.18);
+
+  /* Top-tier Ultra / Pro+ / Ultimate paid tiers: fluorescent gold-amber glow */
+  --plan-ultra-bg: linear-gradient(135deg, #fef9c3 0%, #fde047 48%, #fb923c 100%);
+  --plan-ultra-color: #5a2800;
+  --plan-ultra-border: rgba(245, 158, 11, 0.55);
+  --plan-ultra-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.68),
+    0 0 10px rgba(245, 158, 11, 0.34),
+    0 1px 3px rgba(217, 119, 6, 0.22);
+}
+
+[data-theme="dark"] {
+  --plan-trial-bg: rgba(168, 85, 247, 0.2);
+  --plan-trial-color: #d8b4fe;
+  --plan-trial-border: rgba(192, 132, 252, 0.38);
+
+  --plan-unknown-bg: rgba(239, 68, 68, 0.18);
+  --plan-unknown-color: #fca5a5;
+  --plan-unknown-border: rgba(248, 113, 113, 0.36);
+
+  --plan-member-glow-border: rgba(52, 211, 153, 0.62);
+  --plan-member-glow-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 0 12px rgba(52, 211, 153, 0.42),
+    0 1px 4px rgba(16, 185, 129, 0.26);
+
+  --plan-pro-border: var(--plan-member-glow-border);
+  --plan-pro-shadow: var(--plan-member-glow-shadow);
+  --plan-plus-border: var(--plan-member-glow-border);
+  --plan-plus-shadow: var(--plan-member-glow-shadow);
+  --plan-individual-border: var(--plan-member-glow-border);
+  --plan-individual-shadow: var(--plan-member-glow-shadow);
+  --plan-go-border: var(--plan-member-glow-border);
+  --plan-go-shadow: var(--plan-member-glow-shadow);
+
+  --plan-team-border: rgba(56, 189, 248, 0.62);
+  --plan-team-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 0 12px rgba(56, 189, 248, 0.4),
+    0 1px 4px rgba(14, 165, 233, 0.26);
+
+  --plan-business-border: var(--plan-team-border);
+  --plan-business-shadow: var(--plan-team-shadow);
+  --plan-edu-border: var(--plan-team-border);
+  --plan-edu-shadow: var(--plan-team-shadow);
+
+  --plan-enterprise-border: rgba(251, 191, 36, 0.65);
+  --plan-enterprise-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 0 12px rgba(251, 191, 36, 0.42),
+    0 1px 4px rgba(217, 119, 6, 0.26);
+
+  --plan-ultra-border: rgba(251, 146, 60, 0.68);
+  --plan-ultra-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 0 13px rgba(251, 191, 36, 0.46),
+    0 1px 4px rgba(249, 115, 22, 0.28);
+}
