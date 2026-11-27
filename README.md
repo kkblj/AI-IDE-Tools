@@ -2,15 +2,17 @@
 
 [English](README.en.md) · [Portuguese (BR)](README.pt-br.md) · [한국어](README.ko.md) · 简体中文
 
-[![GitHub stars](https://img.shields.io/github/stars/ai-ide-tools/ai-ide-tools?style=flat&color=gold)](https://github.com/ai-ide-tools/ai-ide-tools)
-[![GitHub downloads](https://img.shields.io/github/downloads/ai-ide-tools/ai-ide-tools/total?style=flat&color=blue)](https://github.com/ai-ide-tools/ai-ide-tools/releases)
-[![GitHub release](https://img.shields.io/github/v/release/ai-ide-tools/ai-ide-tools?style=flat)](https://github.com/ai-ide-tools/ai-ide-tools/releases)
-[![GitHub issues](https://img.shields.io/github/issues/ai-ide-tools/ai-ide-tools)](https://github.com/ai-ide-tools/ai-ide-tools/issues)
+[![GitHub stars](https://img.shields.io/github/stars/kkblj/AI-IDE-Tools?style=flat&color=gold)](https://github.com/kkblj/AI-IDE-Tools)
+[![GitHub downloads](https://img.shields.io/github/downloads/kkblj/AI-IDE-Tools/total?style=flat&color=blue)](https://github.com/kkblj/AI-IDE-Tools/releases)
+[![GitHub release](https://img.shields.io/github/v/release/kkblj/AI-IDE-Tools?style=flat)](https://github.com/kkblj/AI-IDE-Tools/releases)
+[![GitHub issues](https://img.shields.io/github/issues/kkblj/AI-IDE-Tools)](https://github.com/kkblj/AI-IDE-Tools/issues)
 
-一款**通用的 AI IDE 账号管理工具**，目前支持 **Antigravity IDE**、**Codex**、**GitHub Copilot**、**Windsurf**、**Kiro**、**Cursor**、**Grok CLI**、**CodeBuddy**、**CodeBuddy CN**、**Qoder**、**Trae**、**TraeWork**、**Trae CN**、**TraeWork CN**、**Zed**、**ZCode** 和 **WorkBuddy AI**，并支持多账号多实例并行运行。
+一款**通用的 AI IDE 账号管理工具**（AI IDE Account Manager / Account Switcher），用于多账号切换、配额监控、用量统计与多开，目前支持 **Antigravity IDE**、**Codex**、**GitHub Copilot**、**Windsurf**、**Kiro**、**Cursor**、**Grok CLI**、**CodeBuddy**、**CodeBuddy CN**、**Qoder**、**Trae**、**TraeWork**、**Trae CN**、**TraeWork CN**、**Zed**、**ZCode** 和 **WorkBuddy AI**，并支持多账号多实例并行运行。
 
 
 > 本工具旨在帮助用户高效管理多个 AI IDE 账号，支持一键切换、配额监控、自动唤醒与应用多开并行运行，助您充分利用不同账号的资源。
+
+**关键词**：Codex 账号管理 · Codex 切号 · Antigravity 账号管理 · Antigravity 切号 · Kiro 账号 · Claude Code · Cursor · Windsurf · Trae · GitHub Copilot · Gemini CLI · AI IDE 多账号切换 · 配额监控 · 用量统计 · Token 统计
 
 **功能**：一键切号 · 多账号管理 · 应用多开 · 配额监控 · 唤醒任务 · 插件联动 · GitHub Copilot 管理 · Windsurf 管理 · Kiro 管理 · Cursor 管理 · Grok CLI 管理 · CodeBuddy 管理 · CodeBuddy CN 管理 · Qoder 管理 · Trae 套件管理 · Zed 管理 · ZCode 管理
 
@@ -404,7 +406,7 @@ Grok CLI 默认实例通常直接沿用官方 `~/.grok` 目录，启动时不设
 
 ### 选项 A: 手动下载 (推荐)
 
-前往 [GitHub Releases](https://github.com/ai-ide-tools/ai-ide-tools/releases) 下载对应系统的安装包：
+前往 [GitHub Releases](https://github.com/kkblj/AI-IDE-Tools/releases) 下载对应系统的安装包：
 
 *   **macOS**: `.dmg` (Apple Silicon & Intel)
 *   **Windows x64**：`_x64_en-US.msi`（推荐）、`_x64-setup.exe`，或 `x64-portable.zip`（解压即用）
@@ -420,7 +422,7 @@ Ubuntu 20.04 无法安装当前 `.deb`，其软件源缺少 `libwebkit2gtk-4.1-0
 > 需要先安装 Homebrew。
 
 ```bash
-brew tap ai-ide-tools/ai-ide-tools https://github.com/ai-ide-tools/ai-ide-tools
+brew tap kkblj/AI-IDE-Tools https://github.com/kkblj/AI-IDE-Tools
 brew install --cask ai-ide-tools
 ```
 
@@ -450,7 +452,7 @@ brew install --cask --force ai-ide-tools
 
 新的 macOS 正式发布流程会验证 Developer ID 签名、Apple 公证和公证票据，覆盖应用、自动更新包及最终 DMG。首次打开仍可能出现“从互联网下载，是否打开”的正常确认。
 
-如果仍提示损坏，请从[官方 Releases](https://github.com/ai-ide-tools/ai-ide-tools/releases)重新下载已注明签名与公证的版本，核对 `SHA256SUMS.txt` 并重新安装。历史未签名包、本地开发包或被修改的应用仍可能被拦截；不要直接把安全警告视为误报，也不需要默认关闭 Gatekeeper 或移除隔离属性。问题持续时，请提供版本、芯片架构及完整提示。
+如果仍提示损坏，请从[官方 Releases](https://github.com/kkblj/AI-IDE-Tools/releases)重新下载已注明签名与公证的版本，核对 `SHA256SUMS.txt` 并重新安装。历史未签名包、本地开发包或被修改的应用仍可能被拦截；不要直接把安全警告视为误报，也不需要默认关闭 Gatekeeper 或移除隔离属性。问题持续时，请提供版本、芯片架构及完整提示。
 
 ---
 
@@ -482,7 +484,7 @@ npm run tauri build
 
 ### 命令行
 
-从带有 CLI 附件的 [GitHub Release](https://github.com/ai-ide-tools/ai-ide-tools/releases) 下载 `ai-ide-cli_<版本>_linux_<架构>.tar.gz`。按机器选择 `x86_64` 或 `aarch64`，解压后运行 `./ai-ide-cli list codex --json`。发布构建使用 Ubuntu 22.04（x86_64）和 Ubuntu 24.04（aarch64），运行需要系统提供 OpenSSL 3 运行库，无需桌面环境。
+从带有 CLI 附件的 [GitHub Release](https://github.com/kkblj/AI-IDE-Tools/releases) 下载 `ai-ide-cli_<版本>_linux_<架构>.tar.gz`。按机器选择 `x86_64` 或 `aarch64`，解压后运行 `./ai-ide-cli list codex --json`。发布构建使用 Ubuntu 22.04（x86_64）和 Ubuntu 24.04（aarch64），运行需要系统提供 OpenSSL 3 运行库，无需桌面环境。
 
 也可以从源码运行。脚本可用 `--json` 读取标准输出，失败时检查非零退出码和标准错误。
 
@@ -517,7 +519,7 @@ ai-ide-cli api-service remove "服务成员账号ID" --json
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ai-ide-tools/ai-ide-tools&type=Date)](https://star-history.com/#ai-ide-tools/ai-ide-tools&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=kkblj/AI-IDE-Tools&type=Date)](https://star-history.com/#kkblj/AI-IDE-Tools&Date)
 
 ---
 

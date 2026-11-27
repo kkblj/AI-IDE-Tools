@@ -2,14 +2,16 @@
 
 English · [Portuguese (BR)](README.pt-br.md) · [한국어](README.ko.md) · [简体中文](README.md)
 
-[![GitHub stars](https://img.shields.io/github/stars/ai-ide-tools/ai-ide-tools?style=flat&color=gold)](https://github.com/ai-ide-tools/ai-ide-tools)
-[![GitHub downloads](https://img.shields.io/github/downloads/ai-ide-tools/ai-ide-tools/total?style=flat&color=blue)](https://github.com/ai-ide-tools/ai-ide-tools/releases)
-[![GitHub release](https://img.shields.io/github/v/release/ai-ide-tools/ai-ide-tools?style=flat)](https://github.com/ai-ide-tools/ai-ide-tools/releases)
-[![GitHub issues](https://img.shields.io/github/issues/ai-ide-tools/ai-ide-tools)](https://github.com/ai-ide-tools/ai-ide-tools/issues)
+[![GitHub stars](https://img.shields.io/github/stars/kkblj/AI-IDE-Tools?style=flat&color=gold)](https://github.com/kkblj/AI-IDE-Tools)
+[![GitHub downloads](https://img.shields.io/github/downloads/kkblj/AI-IDE-Tools/total?style=flat&color=blue)](https://github.com/kkblj/AI-IDE-Tools/releases)
+[![GitHub release](https://img.shields.io/github/v/release/kkblj/AI-IDE-Tools?style=flat)](https://github.com/kkblj/AI-IDE-Tools/releases)
+[![GitHub issues](https://img.shields.io/github/issues/kkblj/AI-IDE-Tools)](https://github.com/kkblj/AI-IDE-Tools/issues)
 
-A **universal AI IDE account management tool**, currently supporting **Antigravity IDE**, **Codex**, **GitHub Copilot**, **Windsurf**, **Kiro**, **Cursor**, **Grok CLI**, **CodeBuddy**, **CodeBuddy CN**, **Qoder**, **Trae**, **TraeWork**, **Trae CN**, **TraeWork CN**, **Zed**, **ZCode**, and **WorkBuddy AI**, with multi-instance parallel workflows.
+A **universal AI IDE account manager and account switcher** for multi-account switching, quota monitoring, usage statistics and multi-instance workflows, currently supporting **Antigravity IDE**, **Codex**, **GitHub Copilot**, **Windsurf**, **Kiro**, **Cursor**, **Grok CLI**, **CodeBuddy**, **CodeBuddy CN**, **Qoder**, **Trae**, **TraeWork**, **Trae CN**, **TraeWork CN**, **Zed**, **ZCode**, and **WorkBuddy AI**, with multi-instance parallel workflows.
 
 > Designed to help users efficiently manage multiple AI IDE accounts, this tool supports one-click switching, quota monitoring, wake-up tasks, and multi-instance parallel runs, helping you fully utilize resources from different accounts.
+
+**Keywords**: Codex account manager · Codex account switcher · Antigravity account manager · Antigravity account switcher · Kiro · Claude Code · Cursor · Windsurf · Trae · GitHub Copilot · Gemini CLI · AI IDE multi-account · quota monitor · token usage statistics · Tauri · Rust
 
 **Features**: One-click Switch · Multi-account Management · Multi-instance · Quota Monitoring · Wake-up Tasks · Plugin Integration · GitHub Copilot Management · Windsurf Management · Kiro Management · Cursor Management · Grok CLI Management · CodeBuddy Management · CodeBuddy CN Management · Qoder Management · Trae Suite Management · Zed Management · ZCode Management
 
@@ -401,7 +403,7 @@ Notes:
 
 ### Option A: Manual Download (Recommended)
 
-Go to [GitHub Releases](https://github.com/ai-ide-tools/ai-ide-tools/releases) to download the package for your system:
+Go to [GitHub Releases](https://github.com/kkblj/AI-IDE-Tools/releases) to download the package for your system:
 
 *   **macOS**: `.dmg` (Apple Silicon & Intel)
 *   **Windows x64**: `_x64_en-US.msi` (recommended), `_x64-setup.exe`, or `x64-portable.zip` (extract and run)
@@ -417,7 +419,7 @@ Ubuntu 20.04 cannot install the current `.deb` because its repositories lack `li
 > Homebrew is required.
 
 ```bash
-brew tap ai-ide-tools/ai-ide-tools https://github.com/ai-ide-tools/ai-ide-tools
+brew tap kkblj/AI-IDE-Tools https://github.com/kkblj/AI-IDE-Tools
 brew install --cask ai-ide-tools
 ```
 
@@ -446,7 +448,7 @@ For the specific `helper_sandbox_lock_failed` / `.sandbox-bin` access-denied fai
 
 The new macOS release pipeline verifies Developer ID signatures, Apple notarization and stapled tickets for the app, updater archive and final DMG. A normal first-launch confirmation that the app was downloaded from the Internet may still appear.
 
-If the warning persists, download a version explicitly marked as signed and notarized from the [official Releases](https://github.com/ai-ide-tools/ai-ide-tools/releases), verify `SHA256SUMS.txt`, and reinstall. Historical unsigned packages, local development builds and modified apps may still be blocked. Do not assume that a security warning is a false alarm; normal installation does not require disabling Gatekeeper or removing quarantine attributes. When reporting a persistent issue, include the version, processor architecture and full message.
+If the warning persists, download a version explicitly marked as signed and notarized from the [official Releases](https://github.com/kkblj/AI-IDE-Tools/releases), verify `SHA256SUMS.txt`, and reinstall. Historical unsigned packages, local development builds and modified apps may still be blocked. Do not assume that a security warning is a false alarm; normal installation does not require disabling Gatekeeper or removing quarantine attributes. When reporting a persistent issue, include the version, processor architecture and full message.
 
 ---
 
@@ -478,7 +480,7 @@ npm run tauri build
 
 ### Command line
 
-Download `ai-ide-cli_<version>_linux_<architecture>.tar.gz` from a [GitHub Release](https://github.com/ai-ide-tools/ai-ide-tools/releases) with CLI assets. Choose `x86_64` or `aarch64`, extract the archive, and run `./ai-ide-cli list codex --json`. Release builds use Ubuntu 22.04 (x86_64) and Ubuntu 24.04 (aarch64). The CLI requires the system OpenSSL 3 runtime and runs without a desktop environment.
+Download `ai-ide-cli_<version>_linux_<architecture>.tar.gz` from a [GitHub Release](https://github.com/kkblj/AI-IDE-Tools/releases) with CLI assets. Choose `x86_64` or `aarch64`, extract the archive, and run `./ai-ide-cli list codex --json`. Release builds use Ubuntu 22.04 (x86_64) and Ubuntu 24.04 (aarch64). The CLI requires the system OpenSSL 3 runtime and runs without a desktop environment.
 
 You can also run it from source. Scripts can read JSON from stdout with `--json` and check the nonzero exit code and stderr on failure.
 
@@ -513,7 +515,7 @@ ai-ide-cli api-service remove "service-member-account-id" --json
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ai-ide-tools/ai-ide-tools&type=Date)](https://star-history.com/#ai-ide-tools/ai-ide-tools&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=kkblj/AI-IDE-Tools&type=Date)](https://star-history.com/#kkblj/AI-IDE-Tools&Date)
 
 ---
 
