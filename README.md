@@ -72,6 +72,8 @@ CC Switch 默认数据库位于用户目录下的 `.cc-switch/cc-switch.db`，�
 
 > ![Dashboard Overview](docs/images/dashboard_overview.png)
 
+> ![用量统计](docs/images/usage_stats.png)
+
 > 界面截图更新于 2026-11-02，使用 AI IDE Tools v1.3.78 实机拍摄；账号信息已隐藏。
 
 ### 2. Antigravity 账号管理

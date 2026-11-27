@@ -65,6 +65,8 @@ A brand new visual dashboard providing a one-stop status overview:
 
 > ![Dashboard Overview](docs/images/dashboard_overview.png)
 
+> ![Usage Statistics](docs/images/usage_stats.png)
+
 > Screenshots updated on November 2, 2026, captured from AI IDE Tools v1.3.78 with account details hidden.
 
 ### 2. Antigravity Account Management
