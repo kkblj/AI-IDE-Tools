@@ -445,6 +445,9 @@ Notes:
 
 Go to [GitHub Releases](https://github.com/kkblj/ai-ide-tools/releases) to download the package for your system (source is also mirrored on [Gitee](https://gitee.com/kkblj/ai-ide-tools)):
 
+> Available packages: Windows (`.exe` / `.msi` / `portable.zip`); Linux (`.AppImage` / `.deb` / `.rpm` for x86_64 and aarch64); macOS (`.dmg` for Apple Silicon and Intel).
+> macOS `.dmg` packages are currently unsigned and not notarized. On first launch, right-click the app and choose Open, or allow it in System Settings > Privacy & Security.
+
 *   **macOS**: `.dmg` (Apple Silicon & Intel)
 *   **Windows x64**: `_x64_en-US.msi` (recommended), `_x64-setup.exe`, or `x64-portable.zip` (extract and run)
 *   **Windows ARM64**: `_arm64-setup.exe`

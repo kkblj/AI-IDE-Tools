@@ -447,6 +447,9 @@ Grok CLI 默认实例通常直接沿用官方 `~/.grok` 目录，启动时不设
 
 前往 [GitHub Releases](https://github.com/kkblj/ai-ide-tools/releases) 下载对应系统的安装包（国内用户可访问 [Gitee 镜像仓库](https://gitee.com/kkblj/ai-ide-tools)获取源码）：
 
+> 可用安装包：Windows（`.exe` / `.msi` / `portable.zip`）；Linux（`.AppImage` / `.deb` / `.rpm`，支持 x86_64 和 aarch64）；macOS（`.dmg`，支持 Apple Silicon 和 Intel）。
+> macOS `.dmg` 安装包目前未签名、未经公证，首次启动时需右键点击应用并选择“打开”，或在“系统设置 > 隐私与安全性”中允许运行。
+
 *   **macOS**: `.dmg` (Apple Silicon & Intel)
 *   **Windows x64**：`_x64_en-US.msi`（推荐）、`_x64-setup.exe`，或 `x64-portable.zip`（解压即用）
 *   **Windows ARM64**：`_arm64-setup.exe`
