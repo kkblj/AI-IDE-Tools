@@ -10,6 +10,8 @@
 [![GitHub release](https://img.shields.io/github/v/release/kkblj/ai-ide-tools?style=flat)](https://github.com/kkblj/ai-ide-tools/releases)
 [![GitHub issues](https://img.shields.io/github/issues/kkblj/ai-ide-tools)](https://github.com/kkblj/ai-ide-tools/issues)
 
+**代码仓库**：[GitHub](https://github.com/kkblj/ai-ide-tools) · [Gitee（国内镜像）](https://gitee.com/kkblj/ai-ide-tools)
+
 一款**通用的 AI IDE 账号管理工具**（AI IDE Account Manager / Account Switcher），用于多账号切换、配额监控、用量统计与多开，目前支持 **Antigravity IDE**、**Codex**、**GitHub Copilot**、**Windsurf**、**Kiro**、**Cursor**、**Grok CLI**、**CodeBuddy**、**CodeBuddy CN**、**Qoder**、**Trae**、**TraeWork**、**Trae CN**、**TraeWork CN**、**Zed**、**ZCode** 和 **WorkBuddy AI**，并支持多账号多实例并行运行。
 
 
@@ -48,7 +50,7 @@
 
 ## 快速安装与使用 (Quick Install & Usage)
 
-- **桌面端安装包**：前往 [GitHub Releases](https://github.com/kkblj/AI-IDE-Tools/releases) 下载对应平台包（macOS `.dmg`、Windows `.msi` / `.exe` / `portable.zip`、Linux `.deb` / `.rpm` / `.AppImage`），详见 [安装指南](#安装指南-installation)。
+- **桌面端安装包**：前往 [GitHub Releases](https://github.com/kkblj/ai-ide-tools/releases) 下载对应平台包（国内用户也可访问 [Gitee 镜像仓库](https://gitee.com/kkblj/ai-ide-tools)）（macOS `.dmg`、Windows `.msi` / `.exe` / `portable.zip`、Linux `.deb` / `.rpm` / `.AppImage`），详见 [安装指南](#安装指南-installation)。
 - **macOS Homebrew**：
   ```bash
   brew tap kkblj/AI-IDE-Tools https://github.com/kkblj/AI-IDE-Tools
@@ -443,7 +445,7 @@ Grok CLI 默认实例通常直接沿用官方 `~/.grok` 目录，启动时不设
 
 ### 选项 A: 手动下载 (推荐)
 
-前往 [GitHub Releases](https://github.com/kkblj/ai-ide-tools/releases) 下载对应系统的安装包：
+前往 [GitHub Releases](https://github.com/kkblj/ai-ide-tools/releases) 下载对应系统的安装包（国内用户可访问 [Gitee 镜像仓库](https://gitee.com/kkblj/ai-ide-tools)获取源码）：
 
 *   **macOS**: `.dmg` (Apple Silicon & Intel)
 *   **Windows x64**：`_x64_en-US.msi`（推荐）、`_x64-setup.exe`，或 `x64-portable.zip`（解压即用）

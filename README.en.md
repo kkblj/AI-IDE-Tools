@@ -10,6 +10,8 @@ English · [Portuguese (BR)](README.pt-br.md) · [한국어](README.ko.md) · [�
 [![GitHub release](https://img.shields.io/github/v/release/kkblj/ai-ide-tools?style=flat)](https://github.com/kkblj/ai-ide-tools/releases)
 [![GitHub issues](https://img.shields.io/github/issues/kkblj/ai-ide-tools)](https://github.com/kkblj/ai-ide-tools/issues)
 
+**Repositories**: [GitHub](https://github.com/kkblj/ai-ide-tools) · [Gitee (China mirror)](https://gitee.com/kkblj/ai-ide-tools)
+
 A **universal AI IDE account manager and account switcher** for multi-account switching, quota monitoring, usage statistics and multi-instance workflows, currently supporting **Antigravity IDE**, **Codex**, **GitHub Copilot**, **Windsurf**, **Kiro**, **Cursor**, **Grok CLI**, **CodeBuddy**, **CodeBuddy CN**, **Qoder**, **Trae**, **TraeWork**, **Trae CN**, **TraeWork CN**, **Zed**, **ZCode**, and **WorkBuddy AI**, with multi-instance parallel workflows.
 
 > Designed to help users efficiently manage multiple AI IDE accounts, this tool supports one-click switching, quota monitoring, wake-up tasks, and multi-instance parallel runs, helping you fully utilize resources from different accounts.
@@ -47,7 +49,7 @@ A **universal AI IDE account manager and account switcher** for multi-account sw
 
 ## Quick Install & Usage
 
-- **Desktop Installers**: Download from [GitHub Releases](https://github.com/kkblj/AI-IDE-Tools/releases) (macOS `.dmg`, Windows `.msi` / `.exe` / `portable.zip`, Linux `.deb` / `.rpm` / `.AppImage`). See [Installation Guide](#installation-guide).
+- **Desktop Installers**: Download from [GitHub Releases](https://github.com/kkblj/ai-ide-tools/releases) (Chinese users can also use the [Gitee mirror](https://gitee.com/kkblj/ai-ide-tools)) (macOS `.dmg`, Windows `.msi` / `.exe` / `portable.zip`, Linux `.deb` / `.rpm` / `.AppImage`). See [Installation Guide](#installation-guide).
 - **macOS Homebrew**:
   ```bash
   brew tap kkblj/AI-IDE-Tools https://github.com/kkblj/AI-IDE-Tools
@@ -441,7 +443,7 @@ Notes:
 
 ### Option A: Manual Download (Recommended)
 
-Go to [GitHub Releases](https://github.com/kkblj/ai-ide-tools/releases) to download the package for your system:
+Go to [GitHub Releases](https://github.com/kkblj/ai-ide-tools/releases) to download the package for your system (source is also mirrored on [Gitee](https://gitee.com/kkblj/ai-ide-tools)):
 
 *   **macOS**: `.dmg` (Apple Silicon & Intel)
 *   **Windows x64**: `_x64_en-US.msi` (recommended), `_x64-setup.exe`, or `x64-portable.zip` (extract and run)
