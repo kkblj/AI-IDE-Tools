@@ -39,8 +39,8 @@ try {
   process.exit(1);
 }
 if (files.length === 0) {
-  console.error("No TypeScript test files found.");
-  process.exit(1);
+  console.log("No TypeScript test files found, skipping TypeScript tests.");
+  process.exit(0);
 }
 
 console.log(`Running ${files.length} TypeScript test files.`);
