@@ -365,6 +365,7 @@ fn spawn_refresh(platform: PlatformId, account_id: Option<String>) {
                     .map(|_| 0)
             }
             (PlatformId::Zed, None) => commands::zed::refresh_all_zed_tokens(app.clone()).await,
+            _ => Err("Refresh is not supported for this platform".to_string()),
         };
         let _ = refresh_result;
         refresh_native_menu_snapshot();
