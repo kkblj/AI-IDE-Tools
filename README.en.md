@@ -1,4 +1,7 @@
-# AI IDE Tools
+# AI IDE Tools — Universal AI IDE Account Switcher & Quota Monitor
+
+> **Universal desktop AI IDE & CLI account switcher, quota monitor, token usage tracker, and multi-instance manager (built with Tauri, Rust & React).**  
+> **一站式 AI IDE / AI CLI 多账号切换、配额监控、Token 用量统计与多实例并行管理桌面工具。**
 
 English · [Portuguese (BR)](README.pt-br.md) · [한국어](README.ko.md) · [简体中文](README.md)
 
@@ -10,6 +13,54 @@ English · [Portuguese (BR)](README.pt-br.md) · [한국어](README.ko.md) · [�
 A **universal AI IDE account manager and account switcher** for multi-account switching, quota monitoring, usage statistics and multi-instance workflows, currently supporting **Antigravity IDE**, **Codex**, **GitHub Copilot**, **Windsurf**, **Kiro**, **Cursor**, **Grok CLI**, **CodeBuddy**, **CodeBuddy CN**, **Qoder**, **Trae**, **TraeWork**, **Trae CN**, **TraeWork CN**, **Zed**, **ZCode**, and **WorkBuddy AI**, with multi-instance parallel workflows.
 
 > Designed to help users efficiently manage multiple AI IDE accounts, this tool supports one-click switching, quota monitoring, wake-up tasks, and multi-instance parallel runs, helping you fully utilize resources from different accounts.
+
+## Contents
+
+- [Core Features](#core-features)
+- [Supported AI IDEs & CLI Tools](#supported-ai-ides--cli-tools)
+- [Quick Install & Usage](#quick-install--usage)
+- [Feature Overview](#feature-overview)
+- [Security & Privacy (Plain-English)](#security--privacy-plain-english)
+- [Settings Guide (Beginner Friendly)](#settings-guide-beginner-friendly)
+- [Installation Guide](#installation-guide)
+- [Development & Build](#development--build)
+- [Keywords](#keywords)
+- [License](#license)
+
+## Core Features
+
+- **Multi-Account Management & One-Click Switching**: Import accounts via OAuth, Refresh Token, JSON, or local client state; organize with tags and batch actions; switch and inject credentials into target clients.
+- **Real-Time Quota Monitoring & Auto-Refresh**: View subscription plans, remaining model quotas, prompt credits / point balances, and reset countdowns with configurable background refresh and alerts.
+- **Token Usage & Cost Analytics**: Track estimated spend, request counts, true total tokens, cache hit rates, throughput (tok/s), and time-to-first-token across daily trends, platforms, accounts, and models.
+- **Multi-Instance Parallel Workflows**: Bind isolated user data directories and launch flags per account so multiple IDE/CLI instances can run side by side.
+- **Wake-up Tasks, CLI & WebSocket Automation**: Schedule wake-up tasks to trigger quota reset windows early; automate account listing, quota checks, and switching via `ai-ide-cli` or the local WebSocket API (default `127.0.0.1:19528`).
+- **Codex Native Rust API Gateway**: Built-in Rust engine supporting Responses HTTP/SSE/WebSocket, Chat Completions, Claude, Gemini, and Ollama compatibility, with Official-first routing, automatic capability fallback, and context continuation.
+- **Local-First Privacy & 18 Languages**: Stores accounts and logs locally with encrypted credential vaults for sensitive secrets; supports 18 UI languages across macOS, Windows, and Linux.
+
+## Supported AI IDEs & CLI Tools
+
+| Category | Supported Platforms / Tools | Key Capabilities |
+| --- | --- | --- |
+| **Desktop AI IDEs** | Antigravity IDE (`agy`), Codex, GitHub Copilot (VS Code), Windsurf, Kiro, Cursor, CodeBuddy, CodeBuddy CN, Qoder, Trae / TraeWork / Trae CN / TraeWork CN, Zed, ZCode, WorkBuddy AI, T3 Code | Multi-account management, quota/credit monitoring, one-click switching, and multi-instance support (plus CLI & wake-up tasks on supported tools) |
+| **AI CLI & Gateway Integration** | Grok CLI, Claude Model Gateway / Claude Code settings import | Grok OIDC device flow & isolated `GROK_HOME` instances; Anthropic protocol support in Codex Model Providers with Claude Code settings & Gateway clipboard import |
+| **Extended CLI Platforms (CC Switch)** | Gemini CLI, OpenCode, OpenClaw, Hermes, Kimi Code, Pi, Oh My Pi | Isolated CLI account directories, official terminal sign-in, API Key management, local config import, and read-only `.cc-switch/cc-switch.db` import |
+
+## Quick Install & Usage
+
+- **Desktop Installers**: Download from [GitHub Releases](https://github.com/kkblj/AI-IDE-Tools/releases) (macOS `.dmg`, Windows `.msi` / `.exe` / `portable.zip`, Linux `.deb` / `.rpm` / `.AppImage`). See [Installation Guide](#installation-guide).
+- **macOS Homebrew**:
+  ```bash
+  brew tap kkblj/AI-IDE-Tools https://github.com/kkblj/AI-IDE-Tools
+  brew install --cask ai-ide-tools
+  ```
+- **CLI Automation (`ai-ide-cli`)**: Run `ai-ide-cli account platforms --json`, `ai-ide-cli account list codex --json`, or `ai-ide-cli account switch cursor "<account-id>" --json`.
+- **Build from Source**: Requires Node.js v18+, npm v9+, and Rust — run `npm install && npm run tauri dev` (dev) or `npm run tauri build` (release). See [Development & Build](#development--build).
+
+## Keywords
+
+`AI IDE Tools` · `AI IDE Account Manager` · `AI IDE Account Switcher` · `Multi-Account Switcher` · `Quota Monitor` · `Token Usage Statistics` · `Codex` · `Antigravity` · `Kiro` · `Claude Code` · `Cursor` · `Windsurf` · `Trae` · `GitHub Copilot` · `Gemini CLI` · `Grok CLI` · `CodeBuddy` · `Qoder` · `Zed` · `ZCode` · `WorkBuddy AI` · `T3 Code` · `OpenCode` · `Tauri` · `Rust` · `Desktop App` · `AI IDE 多账号切换` · `配额监控` · `用量统计`
+
+---
 
 **Keywords**: Codex account manager · Codex account switcher · Antigravity account manager · Antigravity account switcher · Kiro · Claude Code · Cursor · Windsurf · Trae · GitHub Copilot · Gemini CLI · AI IDE multi-account · quota monitor · token usage statistics · Tauri · Rust
 
