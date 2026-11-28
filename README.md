@@ -1,4 +1,7 @@
-# AI IDE Tools
+# AI IDE Tools — 通用 AI IDE 多账号切换与配额监控工具
+
+> **一站式 AI IDE / AI CLI 多账号切换、配额监控、Token 用量统计与多实例并行管理桌面工具（基于 Tauri + Rust + React）。**  
+> **Universal desktop AI IDE & CLI account switcher, quota monitor, token usage tracker, and multi-instance manager.**
 
 [English](README.en.md) · [Portuguese (BR)](README.pt-br.md) · [한국어](README.ko.md) · 简体中文
 
@@ -11,6 +14,53 @@
 
 
 > 本工具旨在帮助用户高效管理多个 AI IDE 账号，支持一键切换、配额监控、自动唤醒与应用多开并行运行，助您充分利用不同账号的资源。
+
+## 目录 (Contents)
+
+- [核心功能 (Features)](#核心功能-features)
+- [支持的 AI IDE 与 CLI 平台 (Supported IDEs & Tools)](#支持的-ai-ide-与-cli-平台-supported-ides--tools)
+- [快速安装与使用 (Quick Install & Usage)](#快速安装与使用-quick-install--usage)
+- [功能概览](#功能概览)
+- [安全性与隐私（简明版）](#安全性与隐私简明版)
+- [设置项说明（小白版）](#设置项说明小白版)
+- [安装指南 (Installation)](#安装指南-installation)
+- [开发与构建](#开发与构建)
+- [关键词 (Keywords)](#关键词-keywords)
+- [许可证](#许可证)
+
+## 核心功能 (Features)
+
+- **多账号管理与一键切号 (Multi-Account Switcher)**：支持 OAuth 授权、Refresh Token、JSON 与本机配置导入，标签分组与批量管理，一键切换并写回对应客户端凭据。
+- **实时配额监控与自动刷新 (Quota Monitoring)**：实时展示订阅套餐、各模型剩余配额、Prompt Credits / 积分余额与重置时间，支持后台定时刷新与配额预警。
+- **Token 用量与花费统计 (Token Usage & Cost Analytics)**：统一统计估算花费、请求数、真实总 Token、缓存命中率、生成速度（tok/s）与首字耗时，支持按天趋势与多维度分析。
+- **应用多开与实例隔离 (Multi-Instance Workflows)**：为不同账号分配独立用户目录与启动参数，支持多实例同时运行与一键启停/聚焦。
+- **定时唤醒与 CLI / WebSocket 自动化 (Wake-up Tasks & Automation)**：支持定时唤醒触发配额重置周期；提供 `ai-ide-cli` 命令行自动化与本地 WebSocket API（默认 `127.0.0.1:19528`）。
+- **Codex 本地 API 服务网关 (Rust Native API Gateway)**：内置 Rust 原生引擎，兼容 Responses HTTP/SSE/WebSocket、Chat Completions、Claude、Gemini 与 Ollama 协议，支持官方授权优先、自动能力兜底与上下文续接。
+- **本地优先与多语言支持 (Local-First & 18 Languages)**：账号配置与日志默认保存在本机，敏感凭据加密存储；内置 18 种界面语言，支持 macOS、Windows 与 Linux。
+
+## 支持的 AI IDE 与 CLI 平台 (Supported IDEs & Tools)
+
+| 类别 | 支持平台 / 工具 | 核心能力 |
+| --- | --- | --- |
+| **桌面 AI IDE** | Antigravity IDE (`agy`), Codex, GitHub Copilot (VS Code), Windsurf, Kiro, Cursor, CodeBuddy, CodeBuddy CN, Qoder, Trae / TraeWork / Trae CN / TraeWork CN, Zed, ZCode, WorkBuddy AI (国际版), T3 Code | 多账号管理、配额/积分监控、一键切号注入、多实例应用多开（部分平台支持 CLI 与唤醒任务） |
+| **AI CLI 与网关接入** | Grok CLI, Claude 模型网关 / Claude Code settings 导入 | Grok OIDC 授权与独立 `GROK_HOME` 多开；通过 Codex Anthropic 协议接入 Claude 模型网关并导入 Claude Code 配置 |
+| **CC Switch 扩展 CLI** | Gemini CLI, OpenCode, OpenClaw, Hermes, Kimi Code, Pi, Oh My Pi | 独立账号目录、官方终端登录、API Key 管理、本机配置及 `.cc-switch/cc-switch.db` 只读导入与切换启动 |
+
+## 快速安装与使用 (Quick Install & Usage)
+
+- **桌面端安装包**：前往 [GitHub Releases](https://github.com/kkblj/AI-IDE-Tools/releases) 下载对应平台包（macOS `.dmg`、Windows `.msi` / `.exe` / `portable.zip`、Linux `.deb` / `.rpm` / `.AppImage`），详见 [安装指南](#安装指南-installation)。
+- **macOS Homebrew**：
+  ```bash
+  brew tap kkblj/AI-IDE-Tools https://github.com/kkblj/AI-IDE-Tools
+  brew install --cask ai-ide-tools
+  ```
+- **命令行自动化 (`ai-ide-cli`)**：支持 `ai-ide-cli account platforms --json`、`ai-ide-cli account list codex --json`、`ai-ide-cli account switch cursor "<账号ID>" --json` 等全平台自动化指令。
+- **源码构建（开发者）**：需要 Node.js v18+、npm v9+ 与 Rust，执行 `npm install && npm run tauri dev`（开发）或 `npm run tauri build`（构建），详见 [开发与构建](#开发与构建)。
+
+## 关键词 (Keywords)
+
+`AI IDE Tools` · `AI IDE Account Manager` · `AI IDE Account Switcher` · `Multi-Account Switcher` · `Quota Monitor` · `Token Usage Statistics` · `Codex` · `Antigravity` · `Kiro` · `Claude Code` · `Cursor` · `Windsurf` · `Trae` · `GitHub Copilot` · `Gemini CLI` · `Grok CLI` · `CodeBuddy` · `Qoder` · `Zed` · `ZCode` · `WorkBuddy AI` · `T3 Code` · `OpenCode` · `Tauri` · `Rust` · `Desktop App` · `AI IDE 多账号切换` · `配额监控` · `用量统计` · `Token 统计` · `应用多开`
+
 
 **关键词**：Codex 账号管理 · Codex 切号 · Antigravity 账号管理 · Antigravity 切号 · Kiro 账号 · Claude Code · Cursor · Windsurf · Trae · GitHub Copilot · Gemini CLI · AI IDE 多账号切换 · 配额监控 · 用量统计 · Token 统计
 
