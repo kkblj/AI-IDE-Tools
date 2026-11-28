@@ -1,0 +1,107 @@
+name: "📦 Unsigned Packages (Linux + macOS)"
+
+# Builds installers without updater signing keys or Apple certificates.
+# macOS packages are NOT signed or notarized: users must allow them manually.
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Existing GitHub Release tag to upload packages to (empty = only keep workflow artifacts)"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  linux:
+    name: "🐧 Linux ${{ matrix.label }}"
+    runs-on: ${{ matrix.platform }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: x86_64
+            platform: ubuntu-22.04
+          - label: aarch64
+            platform: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential curl wget file libssl-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev patchelf pkg-config libsoup-3.0-dev javascriptcoregtk-4.1 libjavascriptcoregtk-4.1-dev
+          sudo apt-get install -y libnm-dev xdg-utils
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - run: npm run sync-version
+      - run: npm run build
+      - name: Build Linux packages (unsigned updater)
+        env:
+          LINUXDEPLOY_EXCLUDED_LIBRARIES: libwayland-*
+        run: |
+          set -euo pipefail
+          echo '{"bundle":{"createUpdaterArtifacts":false}}' > src-tauri/tauri.unsigned.conf.json
+          npx tauri build --ci --config src-tauri/tauri.prebuilt-frontend.conf.json --config src-tauri/tauri.unsigned.conf.json
+      - name: Collect packages
+        run: |
+          mkdir -p out
+          find target -path '*release/bundle*' \( -name '*.AppImage' -o -name '*.deb' -o -name '*.rpm' \) -exec cp {} out/ \;
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-${{ matrix.label }}
+          path: out/*
+      - name: Upload to release
+        if: ${{ inputs.release_tag != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload "${{ inputs.release_tag }}" out/* --clobber --repo "${{ github.repository }}"
+
+  macos:
+    name: "🍎 macOS ${{ matrix.label }}"
+    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: arm64
+            target: aarch64-apple-darwin
+          - label: x64
+            target: x86_64-apple-darwin
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --prefer-offline --no-audit --no-fund
+      - run: npm run sync-version
+      - run: npm run build
+      - name: Build macOS DMG (unsigned)
+        run: |
+          set -euo pipefail
+          echo '{"bundle":{"createUpdaterArtifacts":false,"macOS":{"signingIdentity":"-"}}}' > src-tauri/tauri.unsigned.conf.json
+          node scripts/tauri.cjs build --ci --target ${{ matrix.target }} --bundles dmg --config src-tauri/tauri.prebuilt-frontend.conf.json --config src-tauri/tauri.unsigned.conf.json
+      - name: Collect packages
+        run: |
+          mkdir -p out
+          find target -path '*release/bundle*' -name '*.dmg' -exec cp {} out/ \;
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos-${{ matrix.label }}
+          path: out/*
+      - name: Upload to release
+        if: ${{ inputs.release_tag != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload "${{ inputs.release_tag }}" out/* --clobber --repo "${{ github.repository }}"
