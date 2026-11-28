@@ -21,33 +21,6 @@
 
 ---
 
-## 스폰서
-
-<table>
-  <tr>
-    <td width="120" align="center">
-      <a href="https://apikey.fun/register?aff=COCKPIT">
-        <img src="src/assets/icons/apikey-fun.png" alt="APIKEY.FUN" width="72" />
-      </a>
-    </td>
-    <td>
-      <a href="https://apikey.fun/register?aff=COCKPIT"><strong>APIKEY.FUN</strong></a>은(는) 기업과 개인 개발자를 위해 안정적이고 효율적이며 저렴한 AI 모델 API 연동을 제공하는 전문 기업급 서비스입니다. Claude, OpenAI, Gemini 등 주요 인기 모델을 지원하며, 가격은 공식 가격의 7%까지 저렴합니다. 이 프로젝트의 <a href="https://apikey.fun/register?aff=COCKPIT"><strong>전용 링크</strong></a>로 가입하면 <strong>충전 시 5% 할인</strong>을 상시 받을 수 있습니다.
-    </td>
-  </tr>
-  <tr>
-    <td width="120" align="center">
-      <a href="https://roxybrowser.cn?code=0326VTDA">
-        <img src="src/assets/icons/roxybrowser.jpg" alt="RoxyBrowser" width="96" />
-      </a>
-    </td>
-    <td>
-      <a href="https://roxybrowser.cn?code=0326VTDA"><strong>RoxyBrowser</strong></a>는 다중 계정 운영과 AI 자동화 시나리오를 위한 지문 브라우저로, 독립적인 브라우저 지문 환경, Cookie / 저장소 격리, Roxy 네이티브 주거용 IP, 팀 협업, API / MCP 자동화를 지원합니다. AI 계정 매트릭스 관리, 계정 연관 위험 감소, 장기 사용 안정성 향상에 적합합니다. AI IDE Tools <a href="https://roxybrowser.cn?code=0326VTDA"><strong>초대 링크</strong></a>로 가입 또는 구매하면 팬 할인 10%를 받을 수 있습니다.
-    </td>
-  </tr>
-</table>
-
----
-
 ## 기능 개요
 
 ### 1. 대시보드 (Dashboard)

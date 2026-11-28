@@ -5,10 +5,10 @@
 
 English · [Portuguese (BR)](README.pt-br.md) · [한국어](README.ko.md) · [简体中文](README.md)
 
-[![GitHub stars](https://img.shields.io/github/stars/kkblj/AI-IDE-Tools?style=flat&color=gold)](https://github.com/kkblj/AI-IDE-Tools)
-[![GitHub downloads](https://img.shields.io/github/downloads/kkblj/AI-IDE-Tools/total?style=flat&color=blue)](https://github.com/kkblj/AI-IDE-Tools/releases)
-[![GitHub release](https://img.shields.io/github/v/release/kkblj/AI-IDE-Tools?style=flat)](https://github.com/kkblj/AI-IDE-Tools/releases)
-[![GitHub issues](https://img.shields.io/github/issues/kkblj/AI-IDE-Tools)](https://github.com/kkblj/AI-IDE-Tools/issues)
+[![GitHub stars](https://img.shields.io/github/stars/kkblj/ai-ide-tools?style=flat&color=gold)](https://github.com/kkblj/ai-ide-tools)
+[![GitHub downloads](https://img.shields.io/github/downloads/kkblj/ai-ide-tools/total?style=flat&color=blue)](https://github.com/kkblj/ai-ide-tools/releases)
+[![GitHub release](https://img.shields.io/github/v/release/kkblj/ai-ide-tools?style=flat)](https://github.com/kkblj/ai-ide-tools/releases)
+[![GitHub issues](https://img.shields.io/github/issues/kkblj/ai-ide-tools)](https://github.com/kkblj/ai-ide-tools/issues)
 
 A **universal AI IDE account manager and account switcher** for multi-account switching, quota monitoring, usage statistics and multi-instance workflows, currently supporting **Antigravity IDE**, **Codex**, **GitHub Copilot**, **Windsurf**, **Kiro**, **Cursor**, **Grok CLI**, **CodeBuddy**, **CodeBuddy CN**, **Qoder**, **Trae**, **TraeWork**, **Trae CN**, **TraeWork CN**, **Zed**, **ZCode**, and **WorkBuddy AI**, with multi-instance parallel workflows.
 
@@ -78,35 +78,22 @@ A **universal AI IDE account manager and account switcher** for multi-account sw
 
 ---
 
-## Sponsors
-
-<table>
-  <tr>
-    <td width="120" align="center">
-      <a href="https://apikey.fan/register?aff=COCKPIT">
-        <img src="src/assets/icons/apikey-fun.png" alt="APIKEY.FUN" width="72" />
-      </a>
-    </td>
-    <td>
-      <a href="https://apikey.fan/register?aff=COCKPIT"><strong>APIKEY.FUN</strong></a> is a professional enterprise-grade AI relay focused on stable, efficient, and low-cost AI model API access for companies and individual developers. It supports popular models such as Claude, OpenAI, and Gemini, with prices as low as 7% of official pricing. Register through this project <a href="https://apikey.fan/register?aff=COCKPIT"><strong>exclusive link</strong></a> to receive an exclusive <strong>permanent 5% top-up discount</strong>.
-    </td>
-  </tr>
-  <tr>
-    <td width="120" align="center">
-      <a href="https://roxybrowser.cn?code=0326VTDA">
-        <img src="src/assets/icons/roxybrowser.jpg" alt="RoxyBrowser" width="96" />
-      </a>
-    </td>
-    <td>
-      <a href="https://roxybrowser.cn?code=0326VTDA"><strong>RoxyBrowser</strong></a> is an anti-detect browser for multi-account operations and AI automation, supporting isolated browser fingerprint environments, Cookie / storage isolation, Roxy native residential IPs, team collaboration, and API / MCP automation. It helps users manage AI account matrices, reduce account association risk, and improve long-term stability. Register or purchase through the AI IDE Tools <a href="https://roxybrowser.cn?code=0326VTDA"><strong>invite link</strong></a> to get a 10% fan discount.
-    </td>
-  </tr>
-</table>
-
----
-
 ## Feature Overview
 
+### ✨ Highlight: Multi-Platform Account Intelligence Testing
+
+"Account intelligence testing" gives the models behind your accounts the same prompt (e.g. the classic "draw a pelican riding a bicycle" SVG challenge) so you can see **which account or model is smarter and faster**. Select accounts across several platforms, run them all at once, and review each answer in a single "Test Results" window with one tab per platform:
+
+- **Parallel across platforms**: Antigravity, Codex, Kiro and more run side by side without blocking each other, with live progress per tab (e.g. `Codex · 3/3 · Completed`)
+- **Clear side-by-side answers**: each account gets a card showing the generated output, status, elapsed time and token usage, so you can manually compare quality and speed across accounts and models
+- **Spot degraded accounts**: compare output quality of the same model across accounts to find ones that seem downgraded or respond abnormally, while also confirming they work
+- **Full control**: minimize, stop running tasks, and close the window when done
+
+> ![Multi-platform intelligence testing - Antigravity](docs/images/batch_test_antigravity.jpg)
+>
+> ![Multi-platform intelligence testing - Codex](docs/images/batch_test_codex.jpg)
+>
+> ![Multi-platform intelligence testing - Kiro](docs/images/batch_test_kiro.png)
 ### 1. Dashboard
 
 A brand new visual dashboard providing a one-stop status overview:
@@ -454,7 +441,7 @@ Notes:
 
 ### Option A: Manual Download (Recommended)
 
-Go to [GitHub Releases](https://github.com/kkblj/AI-IDE-Tools/releases) to download the package for your system:
+Go to [GitHub Releases](https://github.com/kkblj/ai-ide-tools/releases) to download the package for your system:
 
 *   **macOS**: `.dmg` (Apple Silicon & Intel)
 *   **Windows x64**: `_x64_en-US.msi` (recommended), `_x64-setup.exe`, or `x64-portable.zip` (extract and run)
@@ -470,7 +457,7 @@ Ubuntu 20.04 cannot install the current `.deb` because its repositories lack `li
 > Homebrew is required.
 
 ```bash
-brew tap kkblj/AI-IDE-Tools https://github.com/kkblj/AI-IDE-Tools
+brew tap kkblj/ai-ide-tools https://github.com/kkblj/ai-ide-tools
 brew install --cask ai-ide-tools
 ```
 
@@ -499,7 +486,7 @@ For the specific `helper_sandbox_lock_failed` / `.sandbox-bin` access-denied fai
 
 The new macOS release pipeline verifies Developer ID signatures, Apple notarization and stapled tickets for the app, updater archive and final DMG. A normal first-launch confirmation that the app was downloaded from the Internet may still appear.
 
-If the warning persists, download a version explicitly marked as signed and notarized from the [official Releases](https://github.com/kkblj/AI-IDE-Tools/releases), verify `SHA256SUMS.txt`, and reinstall. Historical unsigned packages, local development builds and modified apps may still be blocked. Do not assume that a security warning is a false alarm; normal installation does not require disabling Gatekeeper or removing quarantine attributes. When reporting a persistent issue, include the version, processor architecture and full message.
+If the warning persists, download a version explicitly marked as signed and notarized from the [official Releases](https://github.com/kkblj/ai-ide-tools/releases), verify `SHA256SUMS.txt`, and reinstall. Historical unsigned packages, local development builds and modified apps may still be blocked. Do not assume that a security warning is a false alarm; normal installation does not require disabling Gatekeeper or removing quarantine attributes. When reporting a persistent issue, include the version, processor architecture and full message.
 
 ---
 
@@ -531,7 +518,7 @@ npm run tauri build
 
 ### Command line
 
-Download `ai-ide-cli_<version>_linux_<architecture>.tar.gz` from a [GitHub Release](https://github.com/kkblj/AI-IDE-Tools/releases) with CLI assets. Choose `x86_64` or `aarch64`, extract the archive, and run `./ai-ide-cli list codex --json`. Release builds use Ubuntu 22.04 (x86_64) and Ubuntu 24.04 (aarch64). The CLI requires the system OpenSSL 3 runtime and runs without a desktop environment.
+Download `ai-ide-cli_<version>_linux_<architecture>.tar.gz` from a [GitHub Release](https://github.com/kkblj/ai-ide-tools/releases) with CLI assets. Choose `x86_64` or `aarch64`, extract the archive, and run `./ai-ide-cli list codex --json`. Release builds use Ubuntu 22.04 (x86_64) and Ubuntu 24.04 (aarch64). The CLI requires the system OpenSSL 3 runtime and runs without a desktop environment.
 
 You can also run it from source. Scripts can read JSON from stdout with `--json` and check the nonzero exit code and stderr on failure.
 
@@ -566,7 +553,7 @@ ai-ide-cli api-service remove "service-member-account-id" --json
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=kkblj/AI-IDE-Tools&type=Date)](https://star-history.com/#kkblj/AI-IDE-Tools&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=kkblj/ai-ide-tools&type=Date)](https://star-history.com/#kkblj/ai-ide-tools&Date)
 
 ---
 
