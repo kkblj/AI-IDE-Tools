@@ -220,8 +220,6 @@ jobs:
           path: .
 
       - name: "🧪 Test account configuration preservation"
-        # Skipped: tests/fixtures/*.json are missing in this repository
-        if: false
         working-directory: src-tauri
         run: |
           cargo test instance_configuration_save --lib
@@ -239,8 +237,6 @@ jobs:
           node-version: 22
 
       - name: "🧪 Verify Codex protocol parity"
-        # Skipped: runs cargo test on src-tauri which requires missing tests/fixtures/*.json
-        if: false
         run: node scripts/check_codex_protocol_parity.cjs
 
       - name: "🧱 Compile and link application"
