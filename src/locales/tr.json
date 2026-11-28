@@ -10261,11 +10261,11 @@
       "perPage": "Sayfa başına {{count}}"
     },
     "heatmap": {
-      "title": "Usage Heatmap",
-      "subtitle": "Daily usage over the last 53 weeks; expand to compare earlier 53-week spans on the same scale",
-      "spanSummary": "{{tokens}} Tokens · {{requests}} requests · {{cost}}",
-      "showMore": "Show more",
-      "showLess": "Show less"
+      "title": "Kullanım Isı Haritası",
+      "subtitle": "Son 53 haftanın günlük kullanımı; önceki 53 haftalık dönemleri aynı ölçekte karşılaştırmak için genişletin",
+      "spanSummary": "{{tokens}} token · {{requests}} istek · {{cost}}",
+      "showMore": "Daha fazla göster",
+      "showLess": "Daha az göster"
     }
   },
   "deepseek": {
