@@ -10261,11 +10261,11 @@
       "perPage": "{{count}} na stronę"
     },
     "heatmap": {
-      "title": "Usage Heatmap",
-      "subtitle": "Daily usage over the last 53 weeks; expand to compare earlier 53-week spans on the same scale",
-      "spanSummary": "{{tokens}} Tokens · {{requests}} requests · {{cost}}",
-      "showMore": "Show more",
-      "showLess": "Show less"
+      "title": "Mapa cieplna użycia",
+      "subtitle": "Dzienne użycie z ostatnich 53 tygodni; rozwiń, aby porównać wcześniejsze okresy 53 tygodni w tej samej skali",
+      "spanSummary": "{{tokens}} tokenów · {{requests}} żądań · {{cost}}",
+      "showMore": "Pokaż więcej",
+      "showLess": "Pokaż mniej"
     }
   },
   "deepseek": {
