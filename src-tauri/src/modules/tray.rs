@@ -1020,7 +1020,7 @@ fn get_account_display_info(platform: PlatformId, lang: &str) -> AccountDisplayI
     }
 }
 
-#[cfg(any(test, not(target_os = "macos")))]
+#[cfg(not(target_os = "macos"))]
 fn build_cli_account_display_info(platform: PlatformId, lang: &str) -> AccountDisplayInfo {
     let current_name = crate::modules::cli_accounts::list(platform.as_str())
         .ok()
